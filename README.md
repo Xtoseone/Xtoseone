@@ -1,3 +1,5 @@
+![Denis Anchakov | QA Engineer, Full-stack Testing](./Denis_Anchakov_Banner.png)
+
 # Denis Anchakov
 
 **QA Engineer · Full-stack testing · Test automation · CI/CD**
