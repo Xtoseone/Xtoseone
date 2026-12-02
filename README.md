@@ -9,7 +9,7 @@ I build QA from scratch for crypto and fintech startups. As the sole QA engineer
 ## What I do
 
 - **Full-stack testing:** Cover web, mobile web, and Telegram flows. Verify REST APIs and WebSockets, trace frontend and backend failures, and turn findings into reproducible bug reports.
-- **Test automation:** Build API suites in Python and pytest, and Playwright end-to-end tests in TypeScript. Maintain a core regression suite for the flows that matter most before a release.
+- **Test automation:** Build API test suites in Python with pytest and automate browser tests with Selenium (Python) and Playwright (TypeScript). Maintain a core regression suite for the flows that matter most before a release.
 - **CI/CD and QA processes:** Set up GitHub Actions workflows and quality gates. Bring test results into Allure and Slack. Build test plans, review changes with developers, and give the team a repeatable release process.
 - **AI-assisted development:** Write and review code with Codex, Claude, and GPT. Set up a harness for coding assistants with project instructions, scoped tools, and repeatable checks. Review diffs and run tests before trusting generated code.
 
